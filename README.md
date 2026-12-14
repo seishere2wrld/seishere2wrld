@@ -13,8 +13,6 @@ MSc student in Physics (Seismology) at Universitas Syiah Kuala, Banda Aceh, Indo
 - **SeisComP module**: hands-on SeisComP training as part of the seismology module
 - **Deep learning phase picking**: automatic earthquake detection in high-noise regions
 - **Model fine-tuning**: fine-tuning phase pickers on local data
-- **Ambient noise tomography**
-- **HVSR / microtremor site characterization**
 - **Ground-penetrating radar surveys**
 - **Earthquake relocation**
 
