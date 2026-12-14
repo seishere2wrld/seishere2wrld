@@ -1,4 +1,4 @@
-# Hi, I'm Raden Muhammad Yudie 
+# Hi, I'm Raden Muhammad Yudie Sanjaya
 
 MSc student in Physics (Seismology) at Universitas Syiah Kuala, Banda Aceh, Indonesia, and part of TDMRC (Tsunami and Disaster Mitigation Research Center).
 
