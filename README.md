@@ -1,14 +1,14 @@
-# Halo, saya Raden Muhammad Yudie 👋
+# Hi, I'm Raden Muhammad Yudie 👋
 
-Mahasiswa S2 Fisika (Seismologi) di Universitas Syiah Kuala, Banda Aceh, dan bagian dari TDMRC (Tsunami and Disaster Mitigation Research Center).
+MSc student in Physics (Seismology) at Universitas Syiah Kuala, Banda Aceh, Indonesia, and part of TDMRC (Tsunami and Disaster Mitigation Research Center).
 
-## Fokus riset
-- Deteksi gempa otomatis dan phase picking dengan deep learning (SeisBench, PhaseNet)
-- Lokalisasi dan relokasi gempa (SeisComP, VELEST, double-difference)
-- Seismisitas Aceh dan kawasan Danau Toba
+## Research focus
+- Automatic earthquake detection and deep learning phase picking (SeisBench, PhaseNet)
+- Earthquake location and relocation (SeisComP, VELEST, double-difference)
+- Seismicity of Aceh and the Lake Toba region
 
-## Proyek
-- **Modul Seismologi**: modul belajar seismologi terbuka untuk pemula, berbahasa Indonesia
+## Projects
+- **Modul Seismologi**: an open, beginner-friendly seismology learning module in Indonesian
 
-## Alat
+## Tools
 Python · ObsPy · SeisBench · SeisComP · PyGMT · Linux
